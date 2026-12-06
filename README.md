@@ -16,7 +16,7 @@ Once you have your `.afl` (airfoil files made in Airfoilmaker) you will need to 
 - `BAF02.377.523.afl` (wing root near min speed)
 
 
-NOTE: the numbers in these files represent the actual Reynolds numbers themselves. It is important to understand that <b>Reynolds numbers increase as the airfoil’s physical size increase</b> so in this way, my ‘Burd Airfoil’ Number-1 (BAF01) defines the airfoil’s <i>shape</i> but not its size.  Reynolds numbers define the size, as they are a function of the airfoil's shape [mainly, the thickness & length] and the speed at which the airfoil is traveling through the air.
+NOTE: the numbers in these files represent the actual Reynolds numbers themselves. It is important to understand that <b>Reynolds numbers increase as the airfoil’s physical size increase</b> so in this way, my ‘Burd Airfoil’ Number-1 (BAF01) defines the airfoil’s <i>shape</i> but not its size.  Reynolds numbers are a function of the airfoil's chord length, its true airspeed, and the density and dynamic viscosity of the surrounding air.
 
 The diagram below shows only 2 airfoils for a single wing, but in reality, wings can have many more intermediate airfoils to define the shape of the wing profile along the wing’s span.
 
