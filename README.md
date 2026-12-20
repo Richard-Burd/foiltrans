@@ -28,3 +28,11 @@ You will note that the vertical stabilizer doesn’t have a custom airfoil.  Thi
 
 ![airfoil-&-planform-study](https://raw.githubusercontent.com/Richard-Burd/foiltrans/refs/heads/main/airfoil-and-planform-study.jpg)
 
+## Update (A Better Way to Make Airfoils)
+
+Peter Sharpe has created something called [NeuralFoil](https://github.com/peterdsharpe/NeuralFoil) which is an updated alternative to using FoilTrans.  You can read the praises about it [here](https://forums.x-plane.org/files/file/95210-neuralfoil-based-afl-generator-and-default-x-plane-airfoils/)  In this new work flow you would:
+1. draw an airfoil in XFLR5 and export it as a `.dat` file
+2. import the `.dat` file into NeuralFoil and generate the aerodynamic polars at specified Reynolds numbers and angles of attack
+3. Convert aerodynamic data into the X-Plane `.afl` format
+4. Import the `.afl` file into PlaneMaker and assign it to your aircraft, then export it as a `.acf` file
+5. Test fly your new aircraft in X-Plane
